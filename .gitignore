@@ -1,0 +1,25 @@
+# 가상환경, 캐시
+.venv/
+__pycache__/
+*.pyc
+
+# 수업 사이트 데이터 (기사 원문, 외운 표, 대회 기록)
+data/raw/
+data/runs/
+data/model.json
+data/ui_learned.json
+
+# 실행 로그, 화면 캡처 (다른 수강생 이름 포함 가능)
+*.log
+*.png
+*-snap*.html
+
+# 분석 중간 파일 (기사 토큰 포함)
+analysis/*.pkl
+
+# 개인 기록 (레포에 올리지 않는다)
+docs/portfolio_summary.md
+docs/log.md
+
+# README에 쓰는 이미지는 올린다
+!docs/images/*.png

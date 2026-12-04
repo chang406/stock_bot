@@ -1,0 +1,2 @@
+playwright==1.65.3
+kiwipiepy==0.25.1
